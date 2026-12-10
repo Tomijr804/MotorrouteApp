@@ -9,5 +9,7 @@ PLAN.md
 CLAUDE.md
 
 # Gegenereerd door npm en Vite
+# Leeg lockbestand als npm per ongeluk in de hoofdmap draait (de echte staat in app/)
+/package-lock.json
 node_modules/
 dist/
